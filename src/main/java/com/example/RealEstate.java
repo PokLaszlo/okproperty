@@ -6,12 +6,13 @@
 * Date: 2026-03-03
 * Github: https://github.com/oktatrefakt/
 * Licenc: MIT
+* Refatorated: Pók László, Szoft II/N,2026.03.04
 */
 
 package com.example;
 
-public class Tal {
-    String a; //A település city
-    String b; //address vagyis cím
-    int zip; //irányítószám
-}//End of tal
+public class RealEstate {
+    String city;
+    String address; 
+    int zip_code; 
+}
